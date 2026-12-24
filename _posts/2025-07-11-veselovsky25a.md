@@ -1,8 +1,8 @@
 ---
 title: 'Hindsight Merging: Diverse Data Generation with Language Models'
 abstract: Pre-training a language model equips it with a broad understanding of the
-  world, while fine- tuning refines it into a helpful assistant. However, fine-tuning
-  does not exclusively enhance task- specific behaviors but also suppresses some of
+  world, while fine-tuning refines it into a helpful assistant. However, fine-tuning
+  does not exclusively enhance task-specific behaviors but also suppresses some of
   the beneficial variability from pre-training. This reduction in diversity is partly
   due to the optimization process, which theoretically decreases model entropy in
   exchange for task performance. To counteract this, we introduce hindsight merging,
